@@ -1,6 +1,0 @@
-{
-  "summary":  "Final single-stack implementation plan and checklist for Next Horizon incorporating all 7 technical refinements: verified ojdbc17 23.26.4.0.0 driver for Java 25 and Oracle 26ai, React build bundled in Maven WAR with Tomcat 9 SPA fallback filter, secure first-admin bootstrap (public registration never accepts ADMIN), complete 18-module architecture, strict zero-mock/real-API discipline, JUnit 5 business-logic unit tests, and Oracle/Tomcat integration testing guide.",
-  "updatedAt":  "2026-12-26T12:46:40.795086311Z",
-  "requestFeedback":  true,
-  "userFacing":  true
-}
