@@ -1,0 +1,41 @@
+# Next Horizon — External Oracle Database, Security & SMTP Configuration Template
+# Copy this file to a location outside source control (for example:
+# C:\nexthorizon\config\db.properties or /etc/next-horizon/db.properties)
+# and pass -Dnh.config.path=/path/to/db.properties in Tomcat setenv.bat/setenv.sh
+# or set environment variable NH_CONFIG_PATH.
+
+# Oracle AI Database 26ai Free JDBC Connection (ojdbc17 + UCP)
+db.url=jdbc:oracle:thin:@//HOST:1521/FREEPDB1
+db.username=YOUR_DATABASE_USERNAME
+db.password=YOUR_DATABASE_PASSWORD
+db.factory=oracle.jdbc.pool.OracleDataSource
+
+# Oracle Universal Connection Pool (UCP) settings
+db.pool.initialSize=2
+db.pool.minSize=2
+db.pool.maxSize=15
+db.pool.connectionWaitTimeout=10
+
+# One-time First Admin Bootstrap Setup Token (leave blank after first admin is created)
+# Must be at least 16 characters when configured.
+admin.bootstrap.token=CHANGE_ME_BEFORE_FIRST_RUN
+
+# Public application URL used in password reset email links (include /next-horizon if not deployed as ROOT.war)
+app.baseUrl=http://localhost:8080
+
+# Cookie Security (set true when running over HTTPS in production)
+security.cookie.secure=false
+security.cors.allowedOrigins=http://localhost:3000,http://localhost:8080
+
+# SMTP Configuration for Password Recovery Emails
+# Required for /api/auth/forgot-password to send reset links. Leave smtp.enabled=false to disable.
+smtp.enabled=false
+smtp.host=
+smtp.port=587
+smtp.username=
+smtp.password=
+smtp.from=
+smtp.starttls=true
+smtp.ssl=false
+smtp.timeoutMs=10000
+

@@ -1,0 +1,6 @@
+{
+  "name": "Next Horizon",
+  "description": "Job Readiness and Skill Gap Analyzer — Discover Your Skills, Overcome Your Gaps, and Build a Better Future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
