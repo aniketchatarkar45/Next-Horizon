@@ -15,7 +15,7 @@ Next-Horizon is a web-based platform designed to help users explore career oppor
 ![Admin Details](screenshorts/adminDetails.png)
 
 ### 📅 Account Creation
-![Account Creation](screenshorts/createAt.png)
+![Account Creation](screenshorts/createAc.png)
 
 ### 💼 Job Roles
 ![Job Roles](screenshorts/jobRole.png)
