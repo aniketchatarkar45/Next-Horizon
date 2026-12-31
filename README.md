@@ -1,57 +1,40 @@
-# 🌐 Next-Horizon
+# 🚀 Next-Horizon
 
-### Your Journey | Your Opportunities | Your Next Horizon
+### Discover Opportunities | Learn New Skills | Shape Your Future
 
-Next-Horizon is a web-based platform built to bring opportunities, people, and possibilities together through a user-friendly digital experience.
+Next-Horizon is a web-based platform designed to help users explore career opportunities, develop relevant skills, and create a roadmap towards their professional goals.
 
 ---
 
-## 🖼️ Application Preview
+## 📸 Project Screenshots
 
-Explore the different pages and sections of the Next-Horizon platform.
-
-### 🏡 Welcome to Next-Horizon
+### 🏠 Home Page
 ![Home Page](screenshorts/home.png)
 
-### 📚 Discover More About Us
-![About Us](screenshorts/about.png)
+### 👨‍💼 Admin Details
+![Admin Details](screenshorts/adminDetails.png)
 
-### 🔑 Login to Your Account
-![Login Page](screenshorts/login.png)
+### 📅 Account Creation
+![Account Creation](screenshorts/createAt.png)
 
-### ✍️ Create a New Account
-![Registration Page](screenshorts/register.png)
+### 💼 Job Roles
+![Job Roles](screenshorts/jobRole.png)
 
-### 🧭 Website Navigation
-![Navigation Menu](screenshorts/menu.png)
+### 🛤️ Learning Roadmap
+![Learning Roadmap](screenshorts/learningRoadmap.png)
 
-### 💡 Understanding the Platform
-![How It Works](screenshorts/howItWorks.png)
+### 📚 Learning Resources
+![Learning Resources](screenshorts/resources.png)
 
-### 🚀 Begin Your Journey
-![Getting Started](screenshorts/start_up.png)
-
-### 🤝 Explore Our Community
-![Users](screenshorts/users.png)
-
-### 🛤️ Your Journey Ahead
-![User Journey](screenshorts/journey.png)
-
-### 💬 Community Feedback
-![Reviews](screenshorts/reviews.png)
-
-### 👨‍💻 Meet the Team
-![Our Team](screenshorts/team.png)
-
-### 📩 Get in Touch
-![Contact Us](screenshorts/contactUS.png)
+### 🎯 Learning Tracks
+![Learning Tracks](screenshorts/tracks.png)
 
 ---
 
-## 🙌 Thanks for Visiting!
+## ❤️ Thank You
 
-Thank you for taking the time to explore **Next-Horizon**.
+Thank you for exploring **Next-Horizon**!
 
-If you find this project useful or interesting, don't forget to ⭐ star the repository!
+⭐ If you find this project interesting, don't forget to star the repository.
 
-**Every great journey begins with the next step.**
+**Your next step could shape your future!**
